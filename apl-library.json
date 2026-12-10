@@ -3,7 +3,7 @@
  "package": "minfraud",
  "version": "1.0.0",
  "title": "مكتبة minfraud للغة APL",
- "description": "مكتبة minfraud للغة APL. كلمات عربية للغة APL تلف حزمة minfraud.",
+ "description": "كشف الاحتيال في المعاملات بأسماء عربية: تحضير الطلبات وتنقية بيانات البطاقات.",
  "entry": "minfraud_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
